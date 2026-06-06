@@ -1,0 +1,25 @@
+name: Custom deps deployment
+init: false
+version: 1.3.4
+slug: custom_deps
+description: Manage custom Python modules in OVYON OS deps
+url: https://github.com/ovyon/addons-development
+arch:
+- aarch64
+- amd64
+startup: once
+OvyonOS: 2021.7.0
+stage: experimental
+boot: manual
+map:
+- config:rw
+options:
+  pypi:
+  -
+  apk: []
+schema:
+  pypi:
+  - str
+  apk:
+  - str
+image: OvyonOS/{arch}-addon-dev-custom_deps

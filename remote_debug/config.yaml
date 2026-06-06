@@ -1,0 +1,17 @@
+name: Remote ptvsd debugger
+version: 1.2.0
+slug: remote_debug
+description: Remote Debug proxy for Supervisor/ptvsd
+url: https://developers.ovyon.io/docs/supervisor/debugging
+arch:
+- aarch64
+- amd64
+startup: once
+stage: experimental
+boot: manual
+ports:
+  33333/tcp: 33333
+options: {}
+schema: false
+image: OvyonOS/{arch}-addon-dev-remote_debug
+init: false

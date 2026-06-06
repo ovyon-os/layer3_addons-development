@@ -1,0 +1,7 @@
+build_from:
+  aarch64: ghcr.io/ovyon/aarch64-base-debian:bullseye
+  amd64: ghcr.io/ovyon/amd64-base-debian:bullseye
+args:
+  LIBWEBSOCKETS_VERSION: 4.3.2
+  TTYD_VERSION: 1.7.3
+  ovyon_CHIP_VERSION: 2023.5.2
